@@ -185,7 +185,7 @@
       "DocumentGroups": [
         {
           "DockedHeight": 369,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -196,10 +196,6 @@
               "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": ".gitignore",
@@ -207,7 +203,7 @@
               "RelativeDocumentMoniker": "SOKOBAN\\.gitignore",
               "ToolTip": "D:\\PBL2\\SOKOBAN9\\SOKOBAN2\\SOKOBAN1\\SOKOBAN\\SOKOBAN\\.gitignore",
               "RelativeToolTip": "SOKOBAN\\.gitignore",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
               "WhenOpened": "2025-10-25T03:02:43.668Z",
               "EditorCaption": ""
@@ -223,6 +219,10 @@
               "ViewState": "AgIAAJIAAAAAAAAAAAAtwDkAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
               "WhenOpened": "2025-10-20T12:14:14.99Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
